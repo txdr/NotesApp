@@ -3,6 +3,10 @@
   "WorkspaceRootPath": "C:\\Users\\Taylor\\OneDrive\\Desktop\\2026-College\\ASP.NET\\CapNotesApp\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{675B8215-CC5A-AE8A-EBFA-1EA1BFFD847E}|CapNotesApp.csproj|c:\\users\\taylor\\onedrive\\desktop\\2026-college\\asp.net\\capnotesapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{675B8215-CC5A-AE8A-EBFA-1EA1BFFD847E}|CapNotesApp.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{675B8215-CC5A-AE8A-EBFA-1EA1BFFD847E}|CapNotesApp.csproj|c:\\users\\taylor\\onedrive\\desktop\\2026-college\\asp.net\\capnotesapp\\readme.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}",
       "RelativeMoniker": "D:0:0:{675B8215-CC5A-AE8A-EBFA-1EA1BFFD847E}|CapNotesApp.csproj|solutionrelative:readme.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}"
     },
@@ -13,10 +17,6 @@
     {
       "AbsoluteMoniker": "D:0:0:{675B8215-CC5A-AE8A-EBFA-1EA1BFFD847E}|CapNotesApp.csproj|c:\\users\\taylor\\onedrive\\desktop\\2026-college\\asp.net\\capnotesapp\\controllers\\notescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{675B8215-CC5A-AE8A-EBFA-1EA1BFFD847E}|CapNotesApp.csproj|solutionrelative:controllers\\notescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{675B8215-CC5A-AE8A-EBFA-1EA1BFFD847E}|CapNotesApp.csproj|c:\\users\\taylor\\onedrive\\desktop\\2026-college\\asp.net\\capnotesapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{675B8215-CC5A-AE8A-EBFA-1EA1BFFD847E}|CapNotesApp.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{675B8215-CC5A-AE8A-EBFA-1EA1BFFD847E}|CapNotesApp.csproj|c:\\users\\taylor\\onedrive\\desktop\\2026-college\\asp.net\\capnotesapp\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
@@ -110,30 +110,17 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 1,
+          "SelectedChildIndex": 13,
           "Children": [
             {
               "$type": "Document",
               "DocumentIndex": 1,
-              "Title": "1baf8187-eca4-41cf-b3cd-a985a5ae24ff.png",
-              "DocumentMoniker": "C:\\Users\\Taylor\\OneDrive\\Desktop\\2026-College\\ASP.NET\\CapNotesApp\\wwwroot\\uploads\\1baf8187-eca4-41cf-b3cd-a985a5ae24ff.png",
-              "RelativeDocumentMoniker": "wwwroot\\uploads\\1baf8187-eca4-41cf-b3cd-a985a5ae24ff.png",
-              "ToolTip": "C:\\Users\\Taylor\\OneDrive\\Desktop\\2026-College\\ASP.NET\\CapNotesApp\\wwwroot\\uploads\\1baf8187-eca4-41cf-b3cd-a985a5ae24ff.png",
-              "RelativeToolTip": "wwwroot\\uploads\\1baf8187-eca4-41cf-b3cd-a985a5ae24ff.png",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001533|",
-              "WhenOpened": "2026-12-18T08:32:25.232Z",
-              "EditorCaption": "",
-              "OwnerCaption": "%2"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 0,
               "Title": "ReadMe.MD",
               "DocumentMoniker": "C:\\Users\\Taylor\\OneDrive\\Desktop\\2026-College\\ASP.NET\\CapNotesApp\\ReadMe.MD",
               "RelativeDocumentMoniker": "ReadMe.MD",
               "ToolTip": "C:\\Users\\Taylor\\OneDrive\\Desktop\\2026-College\\ASP.NET\\CapNotesApp\\ReadMe.MD",
               "RelativeToolTip": "ReadMe.MD",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB4AAAARAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001818|",
               "WhenOpened": "2026-12-18T08:25:04.061Z",
               "EditorCaption": "",
@@ -225,7 +212,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 3,
               "Title": "NotesController.cs",
               "DocumentMoniker": "C:\\Users\\Taylor\\OneDrive\\Desktop\\2026-College\\ASP.NET\\CapNotesApp\\Controllers\\NotesController.cs",
               "RelativeDocumentMoniker": "Controllers\\NotesController.cs",
@@ -308,6 +295,33 @@
             },
             {
               "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Taylor\\OneDrive\\Desktop\\2026-College\\ASP.NET\\CapNotesApp\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\Taylor\\OneDrive\\Desktop\\2026-College\\ASP.NET\\CapNotesApp\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-18T03:23:13.81Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "1baf8187-eca4-41cf-b3cd-a985a5ae24ff.png",
+              "DocumentMoniker": "C:\\Users\\Taylor\\OneDrive\\Desktop\\2026-College\\ASP.NET\\CapNotesApp\\wwwroot\\uploads\\1baf8187-eca4-41cf-b3cd-a985a5ae24ff.png",
+              "RelativeDocumentMoniker": "wwwroot\\uploads\\1baf8187-eca4-41cf-b3cd-a985a5ae24ff.png",
+              "ToolTip": "C:\\Users\\Taylor\\OneDrive\\Desktop\\2026-College\\ASP.NET\\CapNotesApp\\wwwroot\\uploads\\1baf8187-eca4-41cf-b3cd-a985a5ae24ff.png",
+              "RelativeToolTip": "wwwroot\\uploads\\1baf8187-eca4-41cf-b3cd-a985a5ae24ff.png",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001533|",
+              "WhenOpened": "2026-12-18T08:32:25.232Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
               "DocumentIndex": 7,
               "Title": "Login.cshtml",
               "DocumentMoniker": "C:\\Users\\Taylor\\OneDrive\\Desktop\\2026-College\\ASP.NET\\CapNotesApp\\Views\\Account\\Login.cshtml",
@@ -317,20 +331,6 @@
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAARAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
               "WhenOpened": "2026-12-18T04:03:07.793Z",
-              "EditorCaption": "",
-              "OwnerCaption": "%2"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Users\\Taylor\\OneDrive\\Desktop\\2026-College\\ASP.NET\\CapNotesApp\\Program.cs",
-              "RelativeDocumentMoniker": "Program.cs",
-              "ToolTip": "C:\\Users\\Taylor\\OneDrive\\Desktop\\2026-College\\ASP.NET\\CapNotesApp\\Program.cs",
-              "RelativeToolTip": "Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAACEAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-18T03:23:13.81Z",
               "EditorCaption": "",
               "OwnerCaption": "%2"
             },
