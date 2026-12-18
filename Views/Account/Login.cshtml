@@ -1,0 +1,28 @@
+﻿@model LoginModel
+@{
+	ViewData["Title"] = "Log in";
+}
+
+<h1>Log in</h1>
+
+<form asp-action="Login" method="post">
+	<div asp-validation-summary="All" class="text-danger"></div>
+	<p>
+		<label asp-for="Username"></label> <br/>
+		<input asp-for="Username" />
+		<span asp-validation-for="Username" class="text-danger"></span>
+	</p>
+
+	<p>
+		<label asp-for="Password"></label> <br />
+		<input asp-for="Password" />
+		<span asp-validation-for="Password" class="text-danger"></span>
+	</p>
+
+	<button type="submit">Log in</button>
+	<a asp-action="Register">Register</a>
+</form>
+
+@section Scripts {
+	<partial name="_ValidationScriptsPartial" />
+}

@@ -1,0 +1,25 @@
+﻿@model List<NoteModel>
+@{
+	ViewData["Title"] = "My Notes";
+}
+
+<h1>My Notes</h1>
+
+<p><a asp-action="Create">New note</a></p>
+
+@foreach (var note in Model)
+{
+	<div style="border: 1px solid #ccc; padding: 10px; margin-bottom: 10px;">
+		<h3>@note.Title</h3>
+		<p>@note.Content</p>
+		@if (note.ImageUrl != "")
+		{
+			<img src="@note.ImageUrl" style="max-width: 300px" />
+		}
+		<p>@note.CreatedUTC.ToString("u")</p>
+		<a asp-action="Edit" asp-route-id="@note.Id">Edit</a>
+		<form asp-action="Delete" asp-route-id="@note.Id" method="post" style="display: inline">
+			<button type="submit">Delete</button>
+		</form>
+	</div>
+}

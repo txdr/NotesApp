@@ -1,0 +1,33 @@
+﻿@model RegisterModel
+@{
+	ViewData["Title"] = "Register";
+}
+
+<h1>Register</h1>
+
+<form asp-action="Register" method="post">
+	<div asp-validation-summary="All" class="text-danger"></div>
+	<p>
+		<label asp-for="UserName"></label> <br />
+		<input asp-for="UserName" />
+		<span asp-validation-for="UserName" class="text-danger"></span>
+	</p>
+
+	<p>
+		<label asp-for="Password"></label> <br />
+		<input asp-for="Password" />
+		<span asp-validation-for="Password" class="text-danger"></span>
+	</p>
+
+	<p>
+		<label asp-for="ConfirmPassword"></label> <br />
+		<input asp-for="ConfirmPassword" />
+		<span asp-validation-for="ConfirmPassword" class="text-danger"></span>
+	</p>
+	<button type="submit">Register</button>
+	<a asp-action="Login">Log in</a>
+</form>
+
+@section Scripts {
+	<partial name="_ValidationScriptsPartial" />
+}

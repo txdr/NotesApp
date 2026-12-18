@@ -1,0 +1,32 @@
+﻿@model NoteModel
+@{
+	ViewData["Title"] = Model.Id == null ? "New Note" : "Editing Note";
+	var action = Model.Id == null ? "Create" : "Edit";
+}
+
+<h1>@ViewData["Title"]</h1>
+
+<form asp-action="@action" asp-route-id="@Model.Id" method="post" enctype="multipart/form-data">
+	<div asp-validation-summary="All" class="text-danger"></div>
+	<p>
+		<label asp-for="Title"></label> <br />
+		<input asp-for="Title" />
+		<span asp-validation-for="Title" class="text-danger"></span>
+	</p>
+	<p>
+		<label asp-for="Content"></label> <br />
+		<textarea asp-for="Content" rows="6"></textarea>
+		<span asp-validation-for="Content" class="text-danger"></span>
+	</p>
+	<p>
+		<label asp-for="Image">Image (JPG or PNG only, must be under 2 MB)</label> <br />
+		<input asp-for="Image" type="file" accept=".jpg,.png" />
+		<span asp-validation-for="Image" class="text-danger"></span>
+	</p>
+	<button type="submit">Save</button>
+	<a asp-action="Index">Cancel</a>
+</form>
+
+@section Scripts {
+	<partial name="_ValidationScriptsPartial" />
+}
